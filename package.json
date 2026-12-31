@@ -48,7 +48,7 @@
         "clsx": "^2.1.1",
         "cn": "^0.5.2",
         "concurrently": "^10.1.0",
-        "exceljs": "^4.4.0",
+        "exceljs": "^1.7.0",
         "html-to-image": "^1.11.13",
         "input-otp": "^1.5.0",
         "jspdf": "^4.2.1",
